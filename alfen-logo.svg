@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="100" viewBox="0 0 440 100" role="img" aria-label="ALFEN AI">
+ <rect x="2" y="6" width="88" height="88" rx="25" fill="#295d4c"/>
+ <path d="M22 74 44 25a4 4 0 0 1 7.2 0l22 49H60L47.5 44 35 74Z" fill="#e6f2da"/>
+ <path d="M38 62h20" stroke="#a9d68b" stroke-width="5" stroke-linecap="round"/>
+ <path d="M71 18v12M65 24h12" stroke="#c7e8a4" stroke-width="3" stroke-linecap="round"/>
+ <text x="109" y="66" font-family="Arial, sans-serif" font-size="49" font-weight="700" letter-spacing="1" fill="#183b30">ALFEN</text><text x="305" y="66" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#71975e">AI</text>
+</svg>
