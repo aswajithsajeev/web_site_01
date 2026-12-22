@@ -3,7 +3,8 @@ ALFEN AI — WEBSITE DEMO HANDOFF
 Files
   index.html       Self-contained website (image and logo embedded)
   server.py        Python preview server and two-board job-feed proxy
-  alfen-logo.svg   Editable standalone logo asset
+  alfen-logo-transparent.png  Supplied logo with transparent background
+  alfen-icon.png              Symbol used as the browser icon
 
 Run locally
   Requires Python 3. Run: python3 server.py
@@ -36,9 +37,15 @@ Public deployment is NOT production-ready
   privacy requirements and test the deployed environment before launch.
   Hosting account, domain, backend integrations and credentials are not included.
 
+Demo activity counters
+  The homepage shows a clearly labelled client-side demo counter: 300 subscribed
+  members, 459 hired through ALFEN AI and a rotating “1+ subscribed now” ticker.
+  Values increase during demo use and are stored only in the visitor’s browser
+  localStorage. They are simulated, not real analytics or backend metrics.
+
 Testing completed in the local preview
   Desktop home/branding, live CV preview, live job search and skills overlap,
   empty results, plans, sign-up demo, mobile navigation, text CV import, clear,
-  and return-to-home navigation. No uncaught page errors during these tests.
+  and return-to-home navigation, plus homepage demo counters and mobile layout. No uncaught page errors during these tests.
   This is functional smoke testing, not an independent security assessment,
   accessibility audit, load test or production certification.
